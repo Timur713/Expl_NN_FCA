@@ -1,0 +1,15 @@
+.venv/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/*
+!data/.gitkeep
+.DS_Store
+output/qa/
+output/*.log
+.mpl-cache/
+.jupyter/
+.ipython/
+/build/
+/output/results.tmp
